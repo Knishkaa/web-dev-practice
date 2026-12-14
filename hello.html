@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1 id="greeting">Hi!</h1>
+  <button id="btn">Click me</button>
+
+  <script>
+    const greeting = document.getElementById("greeting");
+
+    function sayHello() {
+      greeting.textContent = "Hello Knishka 👋";
+    }
+
+    document.getElementById("btn").addEventListener("click", sayHello);
+  </script>
+</body>
+</html>

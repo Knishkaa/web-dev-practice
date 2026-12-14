@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1 id="status">Light is OFF</h1>
+  <button id="switch">Toggle</button>
+
+  <script>
+    let isOn = false;
+    const status = document.getElementById("status");
+
+    function toggle() {
+      if (isOn === false) {
+        isOn = true;
+        document.body.style.background = "yellow";
+        status.textContent = "Light is ON 💡";
+      } else {
+        isOn = false;
+        document.body.style.background = "white";
+        status.textContent = "Light is OFF";
+      }
+    }
+
+    document.getElementById("switch").addEventListener("click", toggle);
+  </script>
+</body>
+</html>

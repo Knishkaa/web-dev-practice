@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1 id="time">10</h1>
+  <button id="start">Start</button>
+  <button id="stop">Stop</button>
+
+  <script>
+    let seconds = 10;
+    let timer = null;
+    const display = document.getElementById("time");
+
+    function start() {
+      timer = setInterval(function () {
+        seconds = seconds - 1;
+        display.textContent = seconds;
+
+        if (seconds === 0) {
+          clearInterval(timer);
+          display.textContent = "🚀 Liftoff!";
+        }
+      }, 1000);
+    }
+
+    function stop() {
+      clearInterval(timer);
+    }
+
+    document.getElementById("start").addEventListener("click", start);
+    document.getElementById("stop").addEventListener("click", stop);
+  </script>
+</body>
+</html>

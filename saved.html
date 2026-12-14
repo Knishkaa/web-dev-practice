@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1>Clicks: <span id="clicks">0</span></h1>
+  <button id="btn">Click</button>
+
+  <script>
+    let clicks = Number(localStorage.getItem("clicks")) || 0;
+    const display = document.getElementById("clicks");
+    display.textContent = clicks;
+
+    function click() {
+      clicks = clicks + 1;
+      localStorage.setItem("clicks", clicks);
+      display.textContent = clicks;
+    }
+
+    document.getElementById("btn").addEventListener("click", click);
+  </script>
+</body>
+</html>
